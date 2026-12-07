@@ -31,7 +31,20 @@ class ilkUygulama extends StatelessWidget {
                           borderRadius: BorderRadius.circular(20),
                           border: Border.all(width: 4,color:const Color.fromARGB(255, 0, 15, 80))
                       ),
-                      
+                      child: Column(
+                        mainAxisAlignment: MainAxisAlignment.center,
+                        children: [
+                          Text('KIRMIZI BOX',style: TextStyle(color: Colors.white,fontSize: 15),),
+                          SizedBox(height: 20,),
+                          ElevatedButton(onPressed: (){
+                            print('KIRMIZI BUTONA TIKLANDI'); //consola butona tıklandı bilgisini yazdırır
+                          }, style: ElevatedButton.styleFrom(
+                            backgroundColor: const Color.fromARGB(255, 99, 7, 0),
+                            foregroundColor: Colors.white
+                          ),
+                           child: Text('TIKLA'))
+                        ],
+                      ),
                     ),
                     Container(
                       width: 150,
@@ -41,6 +54,21 @@ class ilkUygulama extends StatelessWidget {
                         borderRadius: BorderRadius.circular(20),
                         border: Border.all(width: 4,color: const Color.fromARGB(255, 0, 64, 2))
                       ),
+                    child: Column(
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      children: [
+                        Text('YEŞİL BOX',style: TextStyle(color: Colors.white,fontSize: 15),),
+                        SizedBox(height: 20,),
+                        ElevatedButton(onPressed: (){
+                          print("YEŞİL BUTON TIKLANDI");
+                          },
+                        style: ElevatedButton.styleFrom(
+                          backgroundColor: const Color.fromARGB(255, 2, 67, 4),
+                          foregroundColor: Colors.white
+                        ), child: Text('TIKLA'))
+                      ],
+                    ),
+
                     )
                   ],
                 ),
@@ -56,6 +84,18 @@ class ilkUygulama extends StatelessWidget {
                         borderRadius: BorderRadius.circular(20),
                         border: Border.all(width: 4,color:Colors.amber)
                       ),
+                      child: Column(
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      children: [
+                        Text('PEMBE BOX',style: TextStyle(color: Colors.white,fontSize: 15),),
+                        SizedBox(height: 20,),
+                        ElevatedButton(onPressed: (){print("PEMBE BUTON TIKLANDI");},
+                        style: ElevatedButton.styleFrom(
+                          backgroundColor: const Color.fromARGB(255, 113, 1, 38),
+                          foregroundColor: Colors.white
+                        ), child: Text('TIKLA'))
+                      ],
+                    ),
                     ),
 
                     Container(
@@ -66,6 +106,19 @@ class ilkUygulama extends StatelessWidget {
                         borderRadius: BorderRadius.circular(20),
                         border: Border.all(width: 4,color: const Color.fromARGB(255, 255, 0, 0))
                       ),
+                      child: Column(
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      children: [
+                        Text('TURUNCU BOX',style: TextStyle(color: Colors.white,fontSize: 15),),
+                        SizedBox(height: 20,),
+                        ElevatedButton(onPressed: (){print("TURUNCU BUTON TIKLANDI");},
+                        style: ElevatedButton.styleFrom(
+                          backgroundColor: Colors.amber,
+                          foregroundColor: Colors.black
+                        ),
+                         child: Text('TIKLA'))
+                      ],
+                    ),
                     )
 
                   ],
