@@ -34,6 +34,11 @@ class ilkUygulama extends StatelessWidget {
                       child: Column(
                         mainAxisAlignment: MainAxisAlignment.center,
                         children: [
+                          Icon(
+                            Icons.home,
+                            color: Colors.white,
+                            size: 40,
+                          ),
                           Text('KIRMIZI BOX',style: TextStyle(color: Colors.white,fontSize: 15),),
                           SizedBox(height: 20,),
                           ElevatedButton(onPressed: (){
@@ -57,6 +62,11 @@ class ilkUygulama extends StatelessWidget {
                     child: Column(
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
+                        Icon(
+                          Icons.settings,
+                          color: Colors.white,
+                          size: 40,
+                        ),
                         Text('YEŞİL BOX',style: TextStyle(color: Colors.white,fontSize: 15),),
                         SizedBox(height: 20,),
                         ElevatedButton(onPressed: (){
@@ -87,6 +97,11 @@ class ilkUygulama extends StatelessWidget {
                       child: Column(
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
+                        Icon(
+                          Icons.account_circle,
+                          color:Colors.white,
+                          size: 40,
+                        ),
                         Text('PEMBE BOX',style: TextStyle(color: Colors.white,fontSize: 15),),
                         SizedBox(height: 20,),
                         ElevatedButton(onPressed: (){print("PEMBE BUTON TIKLANDI");},
@@ -109,6 +124,11 @@ class ilkUygulama extends StatelessWidget {
                       child: Column(
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
+                        Icon(
+                          Icons.coffee,
+                          color: Colors.white,
+                          size: 40,
+                        ),
                         Text('TURUNCU BOX',style: TextStyle(color: Colors.white,fontSize: 15),),
                         SizedBox(height: 20,),
                         ElevatedButton(onPressed: (){print("TURUNCU BUTON TIKLANDI");},
